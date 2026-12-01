@@ -1,33 +1,139 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Achadinhos do Rafa</title>
-<meta name="description" content="Achadinhos de academia da Shopee bem avaliados. Personagem criado com IA; links de afiliado.">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhos do Rafa</title>
+<meta name="description" content="Achadinhos de academia com boa nota e muitas vendas, da Shopee, do Mercado Livre e de outras lojas. Personagem criado com IA; links de afiliado.">
+<meta property="og:title" content="Achadinhos do Rafa">
+<meta property="og:description" content="Achadinhos de academia com boa nota e muitas vendas. Ache o produto pelo número do vídeo.">
+<meta property="og:image" content="rafa.jpg">
+<link rel="icon" href="rafa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--cor:#FF5A1F;--fundo:#0f0f10;--card:#1a1a1c;--txt:#f3f3f3;--sub:#a7a7ad}
-*{box-sizing:border-box}body{margin:0;background:var(--fundo);color:var(--txt);font:16px/1.4 system-ui,Segoe UI,Roboto,sans-serif}
-header{max-width:720px;margin:auto;padding:28px 16px 8px;text-align:center}
-header img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--cor)}
-h1{margin:10px 0 4px;font-size:26px}.ia{display:inline-block;background:var(--cor);color:#fff;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:700}
-.aviso{color:var(--sub);font-size:13px;margin:10px 0 0}
-form{max-width:720px;margin:14px auto 0;padding:0 16px;display:flex;gap:8px}
-input{flex:1;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid #333;background:#151517;color:var(--txt);font-size:16px}
-button{padding:12px 18px;border:0;border-radius:12px;background:var(--cor);color:#fff;font-weight:700;font-size:16px}
-main{max-width:720px;margin:auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-.card{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;border:2px solid transparent}
-.card:target{border-color:var(--cor)}.card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
-.num{position:absolute;top:8px;left:8px;background:var(--cor);color:#fff;font-weight:800;border-radius:10px;padding:3px 10px}
-.info{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.nome{margin:0;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.preco{margin:0;font-size:20px;font-weight:800}.meta{margin:0;color:var(--sub);font-size:13px}
-.vazio{grid-column:1/-1;text-align:center;color:var(--sub);padding:40px 0}
-.btn{margin-top:auto;text-align:center;background:#fff;color:#111;font-weight:700;border-radius:10px;padding:9px}
-footer{max-width:720px;margin:auto;padding:8px 16px 40px;color:var(--sub);font-size:12px}
-</style></head><body>
-<header><img src="rafa.png" alt="Rafa"><h1>Achadinhos do Rafa</h1><span class="ia">🤖 Personagem criado com IA</span>
-<p class="aviso">Achadinhos de academia bem avaliados. Os links são de afiliado: posso ganhar uma comissão, sem custo extra para você.</p></header>
-<form onsubmit="var n=document.getElementById('busca').value.trim();if(n)location.hash='n'+n;return false">
-<input id="busca" inputmode="numeric" placeholder="Número do vídeo (ex.: 7)"><button>Achar</button></form>
-<main>
-<p class="vazio">Os primeiros achadinhos chegam em breve.</p>
+:root{--fundo:#f6f6f4;--sup:#ffffff;--txt:#17171a;--sub:#6b6b72;--borda:#e6e6e1;--cor:#FF5A1F;--escuro:#17171a;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--txt);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.topo{max-width:1040px;margin:0 auto;padding:40px 16px 8px;text-align:center}
+.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px;box-shadow:0 0 0 3px var(--sup),0 0 0 4px var(--borda)}
+h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.sub{margin:6px auto 0;max-width:460px;color:var(--sub)}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.selo{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--borda);border-radius:999px;background:var(--sup);font-size:13px;font-weight:500;color:var(--sub);text-decoration:none}
+a.selo:hover{color:var(--txt);border-color:#cfcfc8}
+.ponto{width:7px;height:7px;border-radius:50%;background:var(--cor)}
+.barra{position:sticky;top:0;z-index:5;background:rgba(246,246,244,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent}
+.barra.colada{border-bottom-color:var(--borda)}
+.barra-in{max-width:1040px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+form{display:flex;gap:8px;flex:1 1 280px}
+input{flex:1;min-width:0;height:44px;padding:0 14px;border:1px solid var(--borda);border-radius:12px;background:var(--sup);font:inherit;font-size:16px;color:var(--txt)}
+input:focus{outline:2px solid var(--cor);outline-offset:1px;border-color:transparent}
+button{height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--escuro);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.lojas{display:flex;gap:6px;flex-wrap:wrap}
+.chip{height:36px;padding:0 14px;border:1px solid var(--borda);border-radius:999px;background:var(--sup);color:var(--sub);font-weight:500;font-size:14px}
+.chip[aria-pressed=true]{background:var(--escuro);border-color:var(--escuro);color:#fff}
+.aviso-busca{max-width:1040px;margin:0 auto;padding:0 16px;color:var(--sub);font-size:14px;min-height:0}
+main{max-width:1040px;margin:0 auto;padding:12px 16px 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:640px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(min-width:900px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;background:var(--sup);border:1px solid var(--borda);border-radius:16px;overflow:hidden;scroll-margin-top:90px;transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.card.alvo{border-color:var(--cor);box-shadow:0 0 0 3px color-mix(in srgb,var(--cor) 22%,transparent)}
+.foto{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#fff;border-bottom:1px solid var(--borda)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12px}
+.num{position:absolute;z-index:1;top:10px;left:10px;padding:3px 9px;border-radius:8px;background:var(--escuro);color:#fff;font-size:13px;font-weight:700;letter-spacing:.01em}
+.corpo{display:flex;flex-direction:column;gap:6px;padding:12px 12px 14px;flex:1}
+.loja{font-size:12px;font-weight:600;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+h2{margin:0;font-size:14px;font-weight:500;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+.preco strong{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.preco .obs{font-size:12px;font-weight:600;color:#0a7a3d}
+.preco s{font-size:12px;color:var(--sub)}
+.meta{font-size:13px;color:var(--sub)}
+.meta b{color:var(--txt);font-weight:600}
+.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;height:40px;border-radius:10px;background:var(--escuro);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.btn:hover{background:#000}
+.vazio{grid-column:1/-1;text-align:center;color:var(--sub);padding:56px 0}
+footer{max-width:1040px;margin:0 auto;padding:24px 16px 48px;color:var(--sub);font-size:12px;line-height:1.6}
+footer p{margin:0 0 6px;max-width:720px}
+</style>
+</head>
+<body>
+<header class="topo">
+<img class="avatar" src="rafa.jpg" alt="Foto do Rafa, personagem criado com IA" width="88" height="88">
+<h1>Achadinhos do Rafa</h1>
+<p class="sub">Achadinhos de academia com boa nota e muitas vendas. Ache o produto pelo número que aparece no vídeo.</p>
+<div class="selos"><span class="selo"><span class="ponto"></span>Personagem criado com IA</span><a class="selo" href="https://www.youtube.com/@achadinhosdorafa" target="_blank" rel="noopener">YouTube</a><a class="selo" href="https://www.instagram.com/achadinhosdorafa.fit/" target="_blank" rel="noopener">Instagram</a></div>
+</header>
+<div class="barra" id="barra"><div class="barra-in">
+<form id="form" role="search"><input id="busca" inputmode="numeric" autocomplete="off" placeholder="Número do vídeo (ex.: 7)" aria-label="Número do vídeo"><button>Buscar</button></form>
+
+</div></div>
+<p class="aviso-busca" id="aviso" aria-live="polite"></p>
+<main id="lista">
+<article class="card" id="n6" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/1tacNPe" target="_blank" rel="sponsored noopener"><span class="num">Nº 6</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_790948-MLA106375142306_022026-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>Proteína Bodybuilders Whey Concentrado em pó sabor Baunilha x 2kg 4 un</h2>
+<div class="preco"><strong>R$ 299,99</strong></div>
+<div class="meta"><b>★ 4,5</b> · +50 mil vendidos</div>
+<a class="btn" href="https://meli.la/1tacNPe" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
+<article class="card" id="n5" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/1WMk6sE" target="_blank" rel="sponsored noopener"><span class="num">Nº 5</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_822641-MLA99927864473_112025-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>Whey protein Probiótica Iso Blend em pó sabor Baunilha x 900g</h2>
+<div class="preco"><strong>R$ 96,79</strong><s>R$ 178,02</s></div>
+<div class="meta"><b>★ 4,7</b> · +10 mil vendidos</div>
+<a class="btn" href="https://meli.la/1WMk6sE" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
+<article class="card" id="n4" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/1riEkWc" target="_blank" rel="sponsored noopener"><span class="num">Nº 4</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_776821-MLA99365251528_112025-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>Creatina Max Titanium em pó Sem sabor x 300g 2 un</h2>
+<div class="preco"><strong>R$ 76,56</strong><span class="obs">no Pix</span><s>R$ 179,00</s></div>
+<div class="meta"><b>★ 4,9</b> · +100 mil vendidos</div>
+<a class="btn" href="https://meli.la/1riEkWc" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
+<article class="card" id="n3" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/2LLdxkL" target="_blank" rel="sponsored noopener"><span class="num">Nº 3</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_678358-MLA112725007198_062026-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>Proteína Growth Supplements Basic Whey Pro em pó sabor Morango x 1kg</h2>
+<div class="preco"><strong>R$ 74,90</strong><s>R$ 104,90</s></div>
+<div class="meta"><b>★ 4,8</b> · +10 mil vendidos</div>
+<a class="btn" href="https://meli.la/2LLdxkL" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
+<article class="card" id="n2" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/1bYoBNB" target="_blank" rel="sponsored noopener"><span class="num">Nº 2</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_789947-MLB114204591036_082026-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>Kit 3 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida Preta-marinho-cinza Gg</h2>
+<div class="preco"><strong>R$ 70,78</strong></div>
+<div class="meta"><b>★ 4,6</b> · +1000 vendidos</div>
+<a class="btn" href="https://meli.la/1bYoBNB" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
+<article class="card" id="n1" data-loja="Mercado Livre">
+<a class="foto" href="https://meli.la/213hNs7" target="_blank" rel="sponsored noopener"><span class="num">Nº 1</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_917939-MLA115026330219_072026-O.jpg" alt="" loading="lazy"></a>
+<div class="corpo"><span class="loja">Mercado Livre</span><h2>1000ml Garrafa Térmica Isolada A Vácuo Squeeze Aço Inox 304 para Água Gelada Esporte Academia com Alça e Bico Preto Sólar</h2>
+<div class="preco"><strong>R$ 36,66</strong><s>R$ 59,90</s></div>
+<div class="meta"><b>★ 4,6</b> · +50 mil vendidos</div>
+<a class="btn" href="https://meli.la/213hNs7" target="_blank" rel="sponsored noopener">Ver oferta</a></div></article>
 </main>
-<footer>* Preço e estoque podem mudar; o valor certo é o da Shopee na hora da compra. O Rafa é um personagem de IA e não usou os produtos: as informações vêm da nota, das vendas e da descrição na loja. Suplemento: converse com um nutricionista.</footer>
-</body></html>
+<footer>
+<p><b>Links de afiliado:</b> se você comprar por eles, o canal pode ganhar uma comissão, sem custo extra para você.</p>
+<p>Preço, frete e estoque podem mudar. O valor que vale é o da loja na hora da compra.</p>
+<p>O Rafa é um personagem criado com inteligência artificial e não usou os produtos. As informações vêm da nota, das vendas e da descrição na própria loja. Para suplementos, converse com um nutricionista.</p>
+</footer>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('.card')),aviso=document.getElementById('aviso');
+function marcar(n){cards.forEach(function(c){c.classList.remove('alvo')});
+ if(!n){aviso.textContent='';return}
+ var c=document.getElementById('n'+n);
+ if(!c){aviso.textContent='O Nº '+n+' ainda não está na vitrine.';return}
+ c.style.display='';aviso.textContent='';c.classList.add('alvo');c.scrollIntoView({behavior:'smooth',block:'center'});}
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('busca').value.replace(/[^0-9]/g,'');if(n)history.replaceState(null,'','#n'+n);marcar(n);});
+[].forEach.call(document.querySelectorAll('.chip'),function(b){b.addEventListener('click',function(){
+ [].forEach.call(document.querySelectorAll('.chip'),function(x){x.setAttribute('aria-pressed','false')});
+ b.setAttribute('aria-pressed','true');var l=b.getAttribute('data-loja');
+ cards.forEach(function(c){c.style.display=(!l||c.getAttribute('data-loja')===l)?'':'none'});});});
+var barra=document.getElementById('barra');
+window.addEventListener('scroll',function(){barra.classList.toggle('colada',barra.getBoundingClientRect().top<=0&&window.scrollY>10)},{passive:true});
+var h=location.hash.match(/^#n([0-9]+)$/);if(h)setTimeout(function(){marcar(h[1])},150);
+})();
+</script>
+</body>
+</html>
