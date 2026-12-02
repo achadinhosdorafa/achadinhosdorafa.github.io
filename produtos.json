@@ -88,5 +88,20 @@
     "preco_obs": "",
     "preco_antigo": null,
     "data": "2026-12-01"
+  },
+  {
+    "id": "MLB2147851885",
+    "numero": 7,
+    "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+    "preco": 78.9,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_960337-MLA111724818522_062026-O.jpg",
+    "link": "https://meli.la/1rHAYkJ",
+    "nota": 4.8,
+    "vendas": 250000,
+    "origem": "Mercado Livre",
+    "vendas_txt": "+250 mil vendidos",
+    "preco_obs": "",
+    "preco_antigo": 179.84,
+    "data": "2026-12-01"
   }
 ]
