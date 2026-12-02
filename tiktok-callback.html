@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Conectando ao TikTok</title>
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<main>
+<h1>Conectando…</h1>
+<p>Voltando para o programa no seu computador. Se nada acontecer, verifique se a janela de autorização do programa está aberta.</p>
+</main>
+<script>
+// Retorno do login do TikTok: entrega o codigo ao programa que esta esperando no proprio computador do dono.
+location.replace('http://localhost:8723/callback' + location.search);
+</script>
+</body>
+</html>
