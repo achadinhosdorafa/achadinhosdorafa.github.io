@@ -132,7 +132,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 99.99,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB4279501999",
@@ -192,7 +192,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": null,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB5872060016",
@@ -222,7 +222,7 @@
     "vendas_txt": "+250 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 135.41,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB5965332636",
@@ -237,7 +237,7 @@
     "vendas_txt": "+50 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 104.9,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB5221490621",
@@ -252,7 +252,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 139.9,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB4458414551",
@@ -267,13 +267,13 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 39.9,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB7572863916",
     "numero": 19,
     "nome": "CREATINA GUMMY YOUMINT – SABOR MORANGO – ZERO AÇÚCARES – 60 GOMAS",
-    "preco": 77.9,
+    "preco": 76.99,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_942599-MLA116429899311_082026-O.jpg",
     "link": "https://meli.la/23BKwJx",
     "nota": 4.8,
@@ -282,7 +282,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 112.71,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB3373088145",
@@ -297,7 +297,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 3000,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB4313300945",
@@ -312,7 +312,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 397.58,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   },
   {
     "id": "MLB5035163711",
@@ -327,6 +327,6 @@
     "vendas_txt": "+1000 vendidos",
     "preco_obs": "",
     "preco_antigo": 399.99,
-    "data": "2026-12-02"
+    "data": "2026-12-03"
   }
 ]
