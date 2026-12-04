@@ -282,7 +282,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 112.71,
-    "data": "2026-12-03"
+    "data": "2026-12-04"
   },
   {
     "id": "MLB3373088145",
@@ -297,7 +297,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 3000,
-    "data": "2026-12-03"
+    "data": "2026-12-04"
   },
   {
     "id": "MLB4313300945",
@@ -318,7 +318,7 @@
     "id": "MLB5035163711",
     "numero": 22,
     "nome": "Kit Peso Academia 15kgs Halken Halteres Anilhas Musculação Peso De Academia Preto",
-    "preco": 249.99,
+    "preco": 249.97,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_734042-MLB117962912758_102026-O.jpg",
     "link": "https://meli.la/192ngos",
     "nota": 4.8,
@@ -327,6 +327,6 @@
     "vendas_txt": "+1000 vendidos",
     "preco_obs": "",
     "preco_antigo": 399.99,
-    "data": "2026-12-03"
+    "data": "2026-12-04"
   }
 ]
