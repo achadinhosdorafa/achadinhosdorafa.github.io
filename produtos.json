@@ -27,7 +27,7 @@
     "vendas_txt": "+1000 vendidos",
     "preco_obs": "",
     "preco_antigo": 78.94,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5301111249",
@@ -42,22 +42,22 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 104.9,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5307874438",
     "numero": 4,
     "nome": "Creatina Max Titanium em pó Sem sabor x 300g 2 un",
-    "preco": 76.56,
+    "preco": 78.0,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_776821-MLA99365251528_112025-O.jpg",
     "link": "https://meli.la/1riEkWc",
     "nota": 4.9,
     "vendas": 100000,
     "origem": "Mercado Livre",
     "vendas_txt": "+100 mil vendidos",
-    "preco_obs": "no Pix",
+    "preco_obs": "",
     "preco_antigo": 179,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB3583923149",
@@ -72,7 +72,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 178.02,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB6244084644",
@@ -282,7 +282,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 112.71,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB3373088145",
