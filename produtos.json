@@ -87,13 +87,13 @@
     "vendas_txt": "+50 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 299.99,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB2147851885",
     "numero": 7,
     "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-    "preco": 78.9,
+    "preco": 99.9,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_960337-MLA111724818522_062026-O.jpg",
     "link": "https://meli.la/1rHAYkJ",
     "nota": 4.8,
@@ -102,7 +102,7 @@
     "vendas_txt": "+250 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 179.84,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4324797875",
@@ -117,7 +117,7 @@
     "vendas_txt": "+100 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 104.9,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB7024658826",
@@ -138,22 +138,22 @@
     "id": "MLB4279501999",
     "numero": 10,
     "nome": "Proteína Black Skull Whey 100% HD em pó sabor Chocolate x 900g",
-    "preco": 94.9,
+    "preco": 99.89,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_953920-MLA111544908875_052026-O.jpg",
     "link": "https://meli.la/2AxcCEk",
     "nota": 4.8,
     "vendas": 250000,
     "origem": "Mercado Livre",
     "vendas_txt": "+250 mil vendidos",
-    "preco_obs": "no Pix",
+    "preco_obs": "",
     "preco_antigo": 149.9,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB2147833620",
     "numero": 11,
     "nome": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
-    "preco": 78.9,
+    "preco": 99.9,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_608162-MLA112813208483_062026-O.jpg",
     "link": "https://meli.la/1tjH5QG",
     "nota": 4.8,
@@ -162,13 +162,13 @@
     "vendas_txt": "+100 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 179.84,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB7589083476",
     "numero": 12,
     "nome": "Super Whey Protein Refil 900g Max Titanium Sabor Morango",
-    "preco": 72.9,
+    "preco": 70.0,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_813467-MLA112393792119_052026-O.jpg",
     "link": "https://meli.la/34hDCmn",
     "nota": 4.7,
@@ -177,7 +177,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 269.85,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4972837090",
@@ -207,7 +207,7 @@
     "vendas_txt": "+1 milhão de vendidos",
     "preco_obs": "",
     "preco_antigo": 64.9,
-    "data": "2026-12-02"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4592320910",
@@ -288,7 +288,7 @@
     "id": "MLB3373088145",
     "numero": 20,
     "nome": "Estação Musculação 45Kg Completa Academia Treino WCT Fitness",
-    "preco": 1699.0,
+    "preco": 1483.0,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_921183-MLA99990715977_112025-O.jpg",
     "link": "https://meli.la/2VmmguW",
     "nota": 4.8,
@@ -297,7 +297,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 3000,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4313300945",
