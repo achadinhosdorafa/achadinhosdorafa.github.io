@@ -12,7 +12,7 @@
     "vendas_txt": "+50 mil vendidos",
     "preco_obs": "",
     "preco_antigo": null,
-    "data": "2026-12-04"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB7321285186",
@@ -132,7 +132,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 99.99,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4279501999",
@@ -192,7 +192,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": null,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5872060016",
@@ -222,7 +222,7 @@
     "vendas_txt": "+250 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 135.41,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5965332636",
@@ -237,7 +237,7 @@
     "vendas_txt": "+50 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 104.9,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5221490621",
@@ -252,7 +252,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 139.9,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB4458414551",
@@ -262,12 +262,12 @@
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_843068-MLA106388657212_022026-O.jpg",
     "link": "https://meli.la/2CHLbrq",
     "nota": 4.9,
-    "vendas": 10000,
+    "vendas": 50000,
     "origem": "Mercado Livre",
-    "vendas_txt": "+10 mil vendidos",
+    "vendas_txt": "+50 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 39.9,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB7572863916",
@@ -312,7 +312,7 @@
     "vendas_txt": "+10 mil vendidos",
     "preco_obs": "",
     "preco_antigo": 397.58,
-    "data": "2026-12-03"
+    "data": "2026-12-05"
   },
   {
     "id": "MLB5035163711",
